@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SilentAssist: Silent speech reconstruction for non-verbal quadriplegics"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Namballa
+    given-names: Satish
+    orcid: "https://orcid.org/0009-0003-5612-8281"
+repository-code: "https://github.com/satish888/SilentAssist"
+keywords:
+  - silent speech recognition
+  - lip reading
+  - vision transformer
+  - dysarthria
+  - augmentative and alternative communication
+  - assistive technology
+preferred-citation:
+  type: conference-paper
+  title: "SilentAssist: Silent Speech Reconstruction for Non-Verbal Quadriplegics Using Vision Transformers and LLM-Augmented Language Prior"
+  authors:
+    - family-names: Namballa
+      given-names: Satish
+      orcid: "https://orcid.org/0009-0003-5612-8281"
+  conference:
+    name: "6th International Conference on Advanced Network Technologies and Intelligent Computing (ANTIC 2026)"
+  collection-title: "Communications in Computer and Information Science"
+  publisher:
+    name: "Springer"
