@@ -2,12 +2,12 @@
 
 **Silent Speech Reconstruction for Non-Verbal Quadriplegics Using Vision Transformers and LLM-Augmented Language Prior**
 
-> Published in: *ANTIC 2027*, Springer Communications in Computer and Information Science (CCIS), Scopus indexed.
-> Author: Satish Namballa, Walmart Global Tech, Bengaluru, India
+> Accepted at *ANTIC 2026*, the 6th International Conference on Advanced Network Technologies and Intelligent Computing, IIIT Lucknow, India. To appear in Springer Communications in Computer and Information Science (CCIS).
+> Author: Satish Namballa ([ORCID 0009-0003-5612-8281](https://orcid.org/0009-0003-5612-8281))
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
-[![Springer CCIS](https://img.shields.io/badge/Published-ANTIC%202027-orange.svg)]()
+[![ANTIC 2026](https://img.shields.io/badge/Accepted-ANTIC%202026-orange.svg)]()
 
 ---
 
@@ -33,6 +33,8 @@ Video (30 fps)
 
 ## Repository Structure
 
+The code lives in the `SilentAssist/` folder:
+
 ```
 SilentAssist/
 ├── silentassist/
@@ -49,8 +51,6 @@ SilentAssist/
 │   └── benchmark_latency.py     # Per-stage latency measurement
 ├── configs/
 │   └── default.yaml             # All hyperparameters
-├── paper/
-│   └── ANTIC2027_SilentSpeech_Paper.pdf
 └── requirements.txt
 ```
 
@@ -59,8 +59,8 @@ SilentAssist/
 ## Installation
 
 ```bash
-git clone https://github.com/satishnamballa/SilentAssist.git
-cd SilentAssist
+git clone https://github.com/satish888/SilentAssist.git
+cd SilentAssist/SilentAssist
 pip install -r requirements.txt
 ```
 
@@ -156,18 +156,18 @@ Measured on x86 CPU (Intel Core i7, single thread):
 
 ## Citation
 
-If you use SilentAssist in your research, please cite:
+If you use SilentAssist in your research, please cite the paper (citation metadata for the software is in [CITATION.cff](CITATION.cff)):
 
 ```bibtex
-@inproceedings{namballa2027silentassist,
+@inproceedings{namballa2026silentassist,
   title     = {SilentAssist: Silent Speech Reconstruction for Non-Verbal
                Quadriplegics Using Vision Transformers and
                LLM-Augmented Language Prior},
   author    = {Namballa, Satish},
-  booktitle = {Proceedings of ANTIC 2027},
+  booktitle = {Advanced Network Technologies and Intelligent Computing (ANTIC 2026)},
   series    = {Communications in Computer and Information Science},
   publisher = {Springer},
-  year      = {2027}
+  note      = {Accepted, to appear}
 }
 ```
 
